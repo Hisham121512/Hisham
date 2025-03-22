@@ -1,0 +1,335 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    z-index: 9000;
+    position: fixed;
+}
+nav a{
+   padding-right: 5px;
+}
+.f{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+}
+.f:hover{
+    color: rgb(31, 53, 53);
+    
+}
+
+main{
+    display: inline-flex;
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url(IMG_٢٠٢٥٠٣١٧_١٤١٩٠٤.png);
+    padding-left: 60px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    z-index: 1;
+}
+h1{
+    color: rgb(63, 37, 229);
+    font-size: 40px;
+    text-shadow: 1px 1px 1px rgb(67, 167, 176);
+}
+.button{
+    background-color: rgb(53, 53, 246);
+    color: white;
+    text-align:center;
+    border-radius: 10px;
+    width: 110px;
+    height: 35px;
+    display: flex;
+    padding-left: 5px;
+    padding-right: 5px;
+    flex-direction: column;
+    justify-content: center;
+    transition: 1s;
+    text-decoration: none;
+    padding: 5px;
+    box-shadow: 1px 1px 1px 1px rgb(83, 83, 127);
+}
+.button:hover{
+    scale:1.1 ;
+    background: linear-gradient(to left, rgb(255, 60, 0),rgb(124, 128, 0));
+}
+.g{
+    font-size: 18px;
+    position: relative;
+    top: -5px ;
+    text-shadow: 1px 2px 1px rgb(125, 225, 203);
+}
+.c{
+    font-size: 17px;
+    text-shadow: 1px 2px rgb(70, 145, 164) ;
+}
+.card1{
+    background-image: linear-gradient(to bottom,rgb(37, 101, 184),transparent );
+    border-radius: 10px;
+    width: 250px;
+   
+    margin-left: 10px;
+}
+.j{
+    height: 100px;
+    width: 200px;
+    padding-left: 60px;
+}
+.facebook1{
+   position: absolute;
+   height: 25px;
+   width: 25px;
+   margin-top: 10px; 
+   border-radius: 10px;
+   margin-left: 5px;
+   transition: 0.5s;
+}
+.facebook1:hover{
+   height: 30px;
+   width: 30px;
+}
+.projects{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-image: linear-gradient( rgba(78, 124, 224, 0.721),transparent);
+    align-content: flex-end;
+    z-index: 3;
+}
+.card1{
+    margin-top: 100px;
+    padding: 10px;
+    width: 300px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    color: rgb(206, 235, 255);
+    text-shadow: 1px 1px 1px black;
+    transition: 0.9s;
+   
+}
+.h2{
+    position: relative;
+    left: 480px;
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: 300;
+    text-shadow: 1px 1px 1px blue;
+
+}
+.pre{
+    white-space: pre-wrap;
+    padding: 20px;
+}
+.w{
+    position: absolute;
+    height: 25px;
+    width: 25px;
+    margin-top: 10px; 
+    border-radius: 10px;
+    margin-left: 55px;
+    transition: 0.5s;
+}
+.w:hover{
+    height: 30px;
+    width: 30px;
+}
+#phone{
+    position: relative;
+    left: 20px;
+    height: 100px;
+    width: 100px;
+    margin-right: 60px;
+    
+}
+#footer{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: row;
+    height: 300px;
+    padding: 20px;
+    
+    
+}
+label{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 20px;
+}
+footer{
+    background-image: linear-gradient(transparent,rgba(95, 155, 197, 0.475));
+}
+#contact{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 20px;
+    justify-content: center;
+    background-image: linear-gradient(rgb(67, 74, 109),transparent);
+    margin-left: 20px;
+    border-radius: 20px;
+    padding: 10px;
+    transition: 0.9s;
+}
+.logo{ 
+    font-size: 35px;
+    font-weight: 300;
+    color: rgb(20, 19, 19);
+    text-shadow: 1px 1px 1px rgb(79, 102, 177);
+   
+    
+}
+.m{
+    text-align: center;
+    margin-top: 1px;
+    position: relative;
+    
+}
+#phon{
+    height: 100px;
+    width: 100px;
+    position: relative;
+    left: 35px;
+    transition: 0.9s;
+}
+.card1:hover{
+    transform: translateY(-10px);
+}
+#contact:hover{
+    translate: 0, 10px;transform: translateY(-10px);
+    translate:5px;
+}
+.code{
+    scale: 0.2;
+    background-attachment: scroll;
+    margin-right: -100px;
+    position: relative;
+    left: -150px;
+}
+#bye{
+    font-size: 25px;
+    color: black;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+#wats{
+    height: 35px;
+    width: 35px;
+    position: fixed;
+    top: 750px;
+    right: 10px;
+    transition: 0.8s;
+}
+#wats:hover{
+    scale: 1.2;
+
+}
+.videos{
+    height: 100vh;
+    display: flex;
+   justify-content: center;
+    align-content: center;
+    flex-direction: column;
+    margin-top: 200px;
+    width: 100%;  
+}
+.name{
+    width: 100%; 
+    text-align: center;
+    font-size: 35px;
+    font-weight: 600px;
+    color: rgb(92, 73, 212);
+    
+    text-shadow: 2px 2px 1px black;
+}
+.video1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 100px;  
+    height: 100vh;
+}
+a{
+    text-decoration: none;
+
+}
+.ge{
+    display: flex;
+    flex-direction: row;
+    background-image: linear-gradient(rgba(95, 155, 197, 0.475),transparent);
+    
+}
+.b1 , .b2{
+    margin-bottom: 10px;
+    height: max-content;
+    align-self: center;
+}
+video{
+    border-radius: 10px;
+}
+body{
+    overflow-x: hidden;
+}
+#f::after{
+    content: "";
+    position: absolute;
+    top: 40px;
+    height: 3px;
+    width: 0;
+    left: 1000px;
+    background-color: green;
+    transition: 0.5s;
+}
+#f:hover::after{
+    
+    width: 70px;
+}
+#f1::after{
+  content: "";
+  position: fixed;
+  height: 3px;
+  width: 0px;
+  top: 35px;
+  left:1090px;
+  background-color: green;
+  transition: 0.5s;
+  
+}
+#f1:hover::after{
+    width:70px;
+}
+#f2::after{
+    content: '';
+    position: fixed;
+    height: 3px;
+    width: 0;
+    top: 40px;
+    left: 1180px;
+    background-color: green;
+    transition: 0.5s;
+}
+#f2:hover::after{
+    width: 70px;
+}
+#d2{
+    position: relative;
+    top: -180px;
+}
