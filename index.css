@@ -39,7 +39,7 @@ main{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed; 
+    background-attachment: scroll; 
     z-index: 1;
 }
 h1{
@@ -65,7 +65,7 @@ h1{
     box-shadow: 1px 1px 1px 1px rgb(83, 83, 127);
 }
 .button:hover{
-    scale:1.1 ;
+    transform: scale(1.1);
     background: linear-gradient(to left, rgb(255, 60, 0),rgb(124, 128, 0));
 }
 .g{
@@ -100,8 +100,7 @@ h1{
    transition: 0.5s;
 }
 .facebook1:hover{
-   height: 30px;
-   width: 30px;
+   transform: scale(1.2);
 }
 .projects{
     width: 100%;
@@ -111,6 +110,8 @@ h1{
     background-image: linear-gradient( rgba(78, 124, 224, 0.721),transparent);
     align-content: flex-end;
     z-index: 3;
+    content-visibility: auto;
+    contain-intrinsic-size: 800px 600px;
 }
 .card1{
     margin-top: 100px;
@@ -146,8 +147,7 @@ h1{
     transition: 0.5s;
 }
 .w:hover{
-    height: 30px;
-    width: 30px;
+    transform: scale(1.2);
 }
 #phone{
     position: relative;
@@ -213,8 +213,7 @@ footer{
     transform: translateY(-10px);
 }
 #contact:hover{
-    translate: 0, 10px;transform: translateY(-10px);
-    translate:5px;
+    transform: translateY(-10px);
 }
 .code{
     scale: 0.2;
@@ -239,7 +238,7 @@ footer{
     transition: 0.8s;
 }
 #wats:hover{
-    scale: 1.2;
+    transform: scale(1.2);
 
 }
 .videos{
@@ -266,6 +265,8 @@ footer{
     justify-content: center;
     margin-top: 100px;  
     height: 100vh;
+    content-visibility: auto;
+    contain-intrinsic-size: 600px 400px;
 }
 a{
     text-decoration: none;
@@ -275,6 +276,8 @@ a{
     display: flex;
     flex-direction: row;
     background-image: linear-gradient(rgba(95, 155, 197, 0.475),transparent);
+    content-visibility: auto;
+    contain-intrinsic-size: 800px 600px;
     
 }
 .b1 , .b2{
